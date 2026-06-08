@@ -1,0 +1,35 @@
+# ===== MATLAB =====
+*.asv
+*.autosave
+*.m~
+*.mat
+*.slxc
+*.mlx.bak
+slprj/
+
+# ===== 数据文件（大文件不提交到 Git）=====
+data/*.gz
+data/*.zip
+
+# ===== 报告（Word 大文件不提交）=====
+reports/*.docx
+
+# ===== 系统 / 编辑器 =====
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ===== Git =====
+*.orig
